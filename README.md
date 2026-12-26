@@ -29,7 +29,7 @@ The goal is to classify images that represent Arabic sign language letters. The 
 
 ### Key Steps:
 1. **Data Preprocessing**:
-   - The dataset is split into training and validation sets with an 90%-10% ratio.
+   - The dataset is split into training and validation sets with a 90%-10% ratio.
    - The images are organized into subdirectories by label (Arabic letter).
    - Each directory contains images of the respective letter.
 
@@ -57,3 +57,16 @@ Install the required Python packages using pip:
 
 ```bash
 pip install pandas scikit-learn ultralytics pillow matplotlib
+```
+
+## Usage
+
+Download the dataset from the [Kaggle page](https://www.kaggle.com/competitions/haik-24-arabic-sign-language-image-classification/overview), then run `Notebook7.ipynb`.
+
+## Author
+
+[Achraf Abdelkebir](https://github.com/aachraf94), HAICK 2024 datathon
+
+## License
+
+Code under the [MIT](LICENSE) license. The competition data keeps the terms of its Kaggle page.
